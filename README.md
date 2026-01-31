@@ -159,9 +159,6 @@ https://www.goofish.com/item/123456789
 - El CSV usa UTF-8 con BOM
 - Abre con Excel o editor que soporte UTF-8
 
-## Documentación API
-
-Visita `http://localhost:8080/docs` para documentación interactiva Swagger.
 
 ## Autor
 
